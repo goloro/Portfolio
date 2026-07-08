@@ -1,6 +1,24 @@
 [
   {
     "id": 1,
+    "title": "ALIA",
+    "description": "My university Bachelor's Thesis (TFG). An AI-powered SaaS platform that automates booking management for small businesses, integrating a WhatsApp conversational assistant and a full web administration panel.",
+    "image": "../Images/Proyects/ALIALogo.png",
+    "featured": true,
+    "background": "#f8f9fa",
+    "links": [
+      {
+        "text": "Live Demo",
+        "url": "https://alia-landing-web.vercel.app/"
+      },
+      {
+        "text": "Github",
+        "url": "https://github.com/goloro/ALIA-LandingWeb"
+      }
+    ]
+  },
+  {
+    "id": 2,
     "title": "Portfolio Website",
     "description": "I’ve refreshed my personal website to make it more visual, accessible, and current.",
     "image": null,
@@ -18,12 +36,12 @@
     ]
   },
   {
-    "id": 2,
+    "id": 3,
     "title": "ToDoApp",
     "description": "A productivity app to organize tasks and improve efficiency.",
     "image": "../Images/Proyects/ToDoAppCompleto.png",
     "featured": true,
-    "background": "linear-gradient(135deg, #3a7bd5, #3a6073)",
+    "background": "#0B1E33",
     "links": [
       {
         "text": "Live Demo",
@@ -40,7 +58,7 @@
     ]
   },
   {
-    "id": 3,
+    "id": 4,
     "title": "Means",
     "description": "(FP Final Proyect) Social platform that connects people seeking resources with investors and collaborators ready to help.",
     "image": "../Images/Proyects/MeansCompleto.png",
@@ -58,7 +76,7 @@
     ]
   },
   {
-    "id": 4,
+    "id": 5,
     "title": "Book-Shop-JPA",
     "description": "(FP Proyect) Backend application for a book shop built with Java, JPA, and MySQL.",
     "image": null,
@@ -72,7 +90,7 @@
     ]
   },
   {
-    "id": 5,
+    "id": 6,
     "title": "UnitedMotorsports",
     "description": "(FP Proyect) A motorsport website featuring Formula 1 and MotoGP sections.",
     "image": "../Images/Proyects/UnitedMotorsportsCompleto.png",
@@ -86,7 +104,7 @@
     ]
   },
   {
-    "id": 6,
+    "id": 7,
     "title": "ApiConsults",
     "description": "A web application demonstrating asynchronous API calls using AJAX and Fetch.",
     "image": "../Images/Proyects/ApiConsults.png",
@@ -104,7 +122,7 @@
     ]
   },
   {
-    "id": 7,
+    "id": 8,
     "title": "ToDoList",
     "description": "A simple To-Do List application for managing daily tasks.",
     "image": "../Images/Proyects/ToDoList.png",

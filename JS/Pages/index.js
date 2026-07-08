@@ -28,6 +28,10 @@ async function loadCarousel() {
         const card = document.createElement("div");
         card.className = "project-card";
 
+        if (project.background) {
+            card.style.background = project.background;
+        }
+
         const img = document.createElement("img");
         let imagePath = project.image;
         // Fix path for root index.html (remove ../ if present)

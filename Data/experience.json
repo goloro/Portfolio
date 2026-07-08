@@ -1,7 +1,25 @@
 [
     {
         "id": 1,
-        "date": "Nov 2024 - Present",
+        "date": "July 2026 - Present",
+        "type": "Work",
+        "role": "Hybrid Cloud Analyst",
+        "company": "Deloitte",
+        "description": "After completing my internship, I transitioned to a full-time role continuing to work on on-premise to AWS and Azure migration projects using ATAData.",
+        "logo": "../Images/DeloitteLogo.png",
+        "side": "right"
+    },{
+        "id": 2,
+        "date": "April 2026 - July 2026",
+        "type": "Work",
+        "role": "Hybrid Cloud Intern",
+        "company": "Deloitte",
+        "description": "Supported on-premise to AWS and Azure cloud migration projects using Deloitte's ATAData platform. Assisted the engineering team in the migration workflows and created and reviewed detailed technical documentation to track project progress.",
+        "logo": "../Images/DeloitteLogo.png",
+        "side": "left"
+    },{
+        "id": 3,
+        "date": "November 2024 - January 2026",
         "type": "Work",
         "role": "AI Trainer (Freelance)",
         "company": "Outlier",
@@ -10,8 +28,8 @@
         "side": "right"
     },
     {
-        "id": 2,
-        "date": "Sept 2022 - June 2026",
+        "id": 4,
+        "date": "September 2022 - July 2026",
         "type": "Studies",
         "role": "Sistemas de Información Degree",
         "company": "Universidad Politécnica de Madrid (UPM)",
@@ -20,7 +38,7 @@
         "side": "left"
     },
     {
-        "id": 3,
+        "id": 5,
         "date": "March 2022 - June 2022",
         "type": "Work",
         "role": "Backend Developer Intern",
@@ -30,8 +48,8 @@
         "side": "right"
     },
     {
-        "id": 4,
-        "date": "Sept 2020 - June 2022",
+        "id": 6,
+        "date": "September 2020 - June 2022",
         "type": "Studies",
         "role": "FP Web Development",
         "company": "Innovación en Formación Profesional (IFP)",

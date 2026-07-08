@@ -85,12 +85,6 @@ body {
     line-height: 1.5;
     color: #cccccc;
     margin-bottom: 1.5rem;
-    flex: 1;
-    display: -webkit-box;
-    -webkit-line-clamp: 3;
-    line-clamp: 3;
-    -webkit-box-orient: vertical;
-    overflow: hidden;
     cursor: default;
 }
 

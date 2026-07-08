@@ -52,3 +52,11 @@ async function getProjects() {
 async function getExperience() {
     return await loadData("experience.json");
 }
+
+/**
+ * Retrieves the certificates data.
+ * @returns {Promise<Array>} The certificates list.
+ */
+async function getCertificates() {
+    return await loadData("certificates.json");
+}

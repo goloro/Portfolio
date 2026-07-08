@@ -2,6 +2,7 @@
 const timelineContainer = document.getElementById("timeline-container");
 const softSkillsGrid = document.getElementById("softSkills-grid");
 const technologiesGrid = document.getElementById("technologies-grid");
+const certificatesGrid = document.getElementById("certificates-grid");
 
 // UTILS
 /**
@@ -81,7 +82,35 @@ async function loadSkills() {
     }
 }
 
+async function loadCertificates() {
+    const certificates = await getCertificates();
+    if (!certificates || !certificatesGrid) return;
+
+    certificatesGrid.innerHTML = "";
+
+    certificates.forEach(cert => {
+        const card = document.createElement("div");
+        card.className = "certificate-card";
+        
+        // Handle missing images gracefully
+        const imageHtml = cert.image 
+            ? `<div class="cert-image"><img src="${cert.image}" alt="${cert.title} Logo"></div>`
+            : "";
+
+        card.innerHTML = `
+            ${imageHtml}
+            <div class="cert-content">
+                <h3>${cert.title}</h3>
+                <h4>${cert.issuer}</h4>
+                <span class="cert-date">${cert.date}</span>
+                <a href="${cert.url}" target="_blank" class="cert-link">View Credential</a>
+            </div>
+        `;
+        certificatesGrid.appendChild(card);
+    });
+}
 
 // INIT
 loadTrajectory();
 loadSkills();
+loadCertificates();

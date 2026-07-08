@@ -91,7 +91,7 @@ body {
     border-radius: 12px;
     border: 1px solid rgba(255, 255, 255, 0.1);
     width: 100%;
-    max-width: 450px;
+    max-width: 520px;
     box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
     overflow: hidden;
     transform: perspective(1000px) rotateY(-5deg) rotateX(5deg);
