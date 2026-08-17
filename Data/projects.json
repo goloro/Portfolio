@@ -1,6 +1,20 @@
 [
   {
     "id": 1,
+    "title": "GLUTN",
+    "description": "A free, minimalist PWA for celiacs. Snap a photo of an ingredient label, and the AI (Google Gemini) instantly translates and analyzes it to detect hidden gluten derivatives. Built with React/Next.js, Tailwind, and Serverless functions.",
+    "image": "../Images/Proyects/Glutn_Logo.PNG",
+    "featured": true,
+    "background": "#F4E2CA",
+    "links": [
+      {
+        "text": "Live Demo",
+        "url": "https://glutn.vercel.app"
+      }
+    ]
+  },
+  {
+    "id": 2,
     "title": "ALIA",
     "description": "My university Bachelor's Thesis (TFG). An AI-powered SaaS platform that automates booking management for small businesses, integrating a WhatsApp conversational assistant and a full web administration panel.",
     "image": "../Images/Proyects/ALIALogo.png",
@@ -18,7 +32,7 @@
     ]
   },
   {
-    "id": 2,
+    "id": 3,
     "title": "Portfolio Website",
     "description": "I’ve refreshed my personal website to make it more visual, accessible, and current.",
     "image": null,
@@ -36,7 +50,7 @@
     ]
   },
   {
-    "id": 3,
+    "id": 4,
     "title": "ToDoApp",
     "description": "A productivity app to organize tasks and improve efficiency.",
     "image": "../Images/Proyects/ToDoAppCompleto.png",
@@ -58,7 +72,7 @@
     ]
   },
   {
-    "id": 4,
+    "id": 5,
     "title": "Means",
     "description": "(FP Final Proyect) Social platform that connects people seeking resources with investors and collaborators ready to help.",
     "image": "../Images/Proyects/MeansCompleto.png",
@@ -76,7 +90,7 @@
     ]
   },
   {
-    "id": 5,
+    "id": 6,
     "title": "Book-Shop-JPA",
     "description": "(FP Proyect) Backend application for a book shop built with Java, JPA, and MySQL.",
     "image": null,
@@ -90,7 +104,7 @@
     ]
   },
   {
-    "id": 6,
+    "id": 7,
     "title": "UnitedMotorsports",
     "description": "(FP Proyect) A motorsport website featuring Formula 1 and MotoGP sections.",
     "image": "../Images/Proyects/UnitedMotorsportsCompleto.png",
@@ -104,7 +118,7 @@
     ]
   },
   {
-    "id": 7,
+    "id": 8,
     "title": "ApiConsults",
     "description": "A web application demonstrating asynchronous API calls using AJAX and Fetch.",
     "image": "../Images/Proyects/ApiConsults.png",
@@ -122,7 +136,7 @@
     ]
   },
   {
-    "id": 8,
+    "id": 9,
     "title": "ToDoList",
     "description": "A simple To-Do List application for managing daily tasks.",
     "image": "../Images/Proyects/ToDoList.png",
