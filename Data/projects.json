@@ -3,7 +3,7 @@
     "id": 1,
     "title": "GLUTN",
     "description": "A free, minimalist PWA for celiacs. Snap a photo of an ingredient label, and the AI (Google Gemini) instantly translates and analyzes it to detect hidden gluten derivatives. Built with React/Next.js, Tailwind, and Serverless functions.",
-    "image": "../Images/Proyects/Glutn_Logo.PNG",
+    "image": "../Images/Proyects/Glutn_Logo.png",
     "featured": true,
     "background": "#F4E2CA",
     "links": [

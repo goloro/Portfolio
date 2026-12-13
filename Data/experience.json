@@ -34,6 +34,11 @@
         "role": "Sistemas de Información Degree",
         "company": "Universidad Politécnica de Madrid (UPM)",
         "description": "This program integrates robust software engineering with business strategy and team management, allowing me to align technical execution with overarching business goals.",
+        "award": {
+            "title": "BMC Award – Best Academic Record",
+            "subtitle": "Sistemas de Información Degree · Class of 2025/2026",
+            "image": "../Images/UPM-Award.JPEG"
+        },
         "logo": "../Images/UPMLogo.png",
         "side": "left"
     },

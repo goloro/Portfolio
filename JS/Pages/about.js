@@ -24,6 +24,67 @@ const getIcon = (type) => {
     }
 };
 
+const TROPHY_ICON = `<svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6" />
+    <path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18" />
+    <path d="M4 22h16" />
+    <path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22" />
+    <path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22" />
+    <path d="M18 2H6v7a6 6 0 0 0 12 0V2Z" />
+</svg>`;
+
+function ensureDiplomaModal() {
+    let modal = document.getElementById("diploma-modal");
+    if (modal) return modal;
+
+    modal = document.createElement("div");
+    modal.id = "diploma-modal";
+    modal.className = "diploma-modal";
+    modal.setAttribute("role", "dialog");
+    modal.setAttribute("aria-modal", "true");
+    modal.setAttribute("aria-labelledby", "diploma-modal-title");
+    modal.innerHTML = `
+        <div class="diploma-modal-dialog">
+            <button type="button" class="diploma-modal-close" aria-label="Close diploma preview">&times;</button>
+            <img src="" alt="" class="diploma-modal-image">
+            <div class="diploma-modal-caption">
+                <h3 id="diploma-modal-title"></h3>
+                <p id="diploma-modal-subtitle"></p>
+            </div>
+        </div>
+    `;
+
+    const closeModal = () => {
+        modal.classList.remove("open");
+        document.body.classList.remove("no-scroll");
+    };
+
+    modal.querySelector(".diploma-modal-close").addEventListener("click", closeModal);
+    modal.addEventListener("click", (event) => {
+        if (event.target === modal) closeModal();
+    });
+    document.addEventListener("keydown", (event) => {
+        if (event.key === "Escape" && modal.classList.contains("open")) {
+            closeModal();
+        }
+    });
+
+    document.body.appendChild(modal);
+    return modal;
+}
+
+function openDiplomaModal(award) {
+    const modal = ensureDiplomaModal();
+    const img = modal.querySelector(".diploma-modal-image");
+    img.src = award.image;
+    img.alt = `${award.title} Diploma`;
+    modal.querySelector("#diploma-modal-title").textContent = award.title;
+    modal.querySelector("#diploma-modal-subtitle").textContent = award.subtitle || "";
+
+    modal.classList.add("open");
+    document.body.classList.add("no-scroll");
+}
+
 // FUNCTIONS
 async function loadTrajectory() {
     const experience = await getExperience(); // from dataLoader.js
@@ -38,6 +99,21 @@ async function loadTrajectory() {
         // The JSON has a 'side' property, let's use it.
         timelineItem.className = `timeline-item ${item.side}`;
 
+        const awardHtml = item.award
+            ? `
+                <button type="button" class="timeline-award" aria-label="View ${item.award.title} diploma">
+                    <div class="timeline-award-info">
+                        <span class="timeline-award-badge">${TROPHY_ICON} Academic Award</span>
+                        <strong class="timeline-award-title">${item.award.title}</strong>
+                        <span class="timeline-award-subtitle">${item.award.subtitle}</span>
+                    </div>
+                    <div class="timeline-award-thumb">
+                        <img src="${item.award.image}" alt="${item.award.title} Diploma">
+                    </div>
+                </button>
+            `
+            : "";
+
         timelineItem.innerHTML = `
             <div class="timeline-icon">
                 ${getIcon(item.type)}
@@ -48,8 +124,14 @@ async function loadTrajectory() {
                 <h3>${item.role}</h3>
                 <h4>${item.company}</h4>
                 <p>${item.description}</p>
+                ${awardHtml}
             </div>
         `;
+
+        if (item.award) {
+            const awardButton = timelineItem.querySelector(".timeline-award");
+            awardButton.addEventListener("click", () => openDiplomaModal(item.award));
+        }
 
         timelineContainer.appendChild(timelineItem);
     });
